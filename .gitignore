@@ -1,0 +1,7 @@
+assets/
+cache/
+userdata/
+out/
+generated/
+*.iso
+*.xex
